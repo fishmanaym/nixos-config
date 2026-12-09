@@ -33,6 +33,7 @@
     # $ nix search wget
     environment.systemPackages = with pkgs; [
       # brightnessctl
+      syncthing
       fuzzel # tofi?
       keepassxc
       mako # tiramisu ?
