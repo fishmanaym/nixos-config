@@ -7,6 +7,7 @@
     modules = with self.nixosModules; [
       atlas
       broken-kb
+      muteLEDFix
 
       fish
 
