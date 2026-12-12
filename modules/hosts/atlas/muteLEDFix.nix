@@ -20,7 +20,7 @@
     services.acpid = {
       enable = true;
       handlers = {
-        whatever = {
+        muteledfix = {
           event = "button/mute.*";
           action = "${muteled} $1";
         };
